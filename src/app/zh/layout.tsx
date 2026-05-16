@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { PageFrame } from '@/components/layout/PageFrame';
+import { SetHtmlLang } from '@/components/layout/SetHtmlLang';
 import { buildLocalBusinessJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
@@ -13,11 +14,7 @@ export const metadata: Metadata = {
 export default function ZhLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
-      <script
-        dangerouslySetInnerHTML={{
-          __html: 'document.documentElement.lang = "zh-CN";',
-        }}
-      />
+      <SetHtmlLang lang="zh-CN" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(buildLocalBusinessJsonLd('zh')) }}
