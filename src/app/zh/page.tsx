@@ -4,6 +4,7 @@ import { buildPageMetadata } from '@/lib/seo';
 import { Hero } from '@/components/sections/home/Hero';
 import { Philosophy } from '@/components/sections/home/Philosophy';
 import { ModalitiesPreview } from '@/components/sections/home/ModalitiesPreview';
+import { TheSpace } from '@/components/sections/home/TheSpace';
 import { Testimonials } from '@/components/sections/home/Testimonials';
 import { BeginCTA } from '@/components/sections/home/BeginCTA';
 
@@ -24,6 +25,7 @@ export default async function HomePageZh() {
       <Hero dict={dict} locale="zh" />
       <Philosophy dict={dict} locale="zh" />
       <ModalitiesPreview dict={dict} locale="zh" />
+      <TheSpace locale="zh" />
       <Testimonials dict={dict} locale="zh" />
       <BeginCTA dict={dict} locale="zh" />
     </>
