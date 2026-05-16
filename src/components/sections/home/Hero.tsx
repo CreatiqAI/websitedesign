@@ -2,7 +2,7 @@
 
 import dynamic from 'next/dynamic';
 import Image from 'next/image';
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { EASE_BREATHE, DURATION } from '@/lib/motion';
@@ -19,15 +19,24 @@ const SplitText = dynamic(() => import('@/components/reactbits/SplitText'), { ss
 export function Hero({ dict, locale }: { dict: Dictionary; locale: Locale }) {
   const contactHref = locale === 'zh' ? '/zh/contact' : '/contact';
   const isZh = locale === 'zh';
+  const prefersReducedMotion = useReducedMotion();
 
   return (
     <section className="relative isolate flex min-h-[88vh] items-center">
-      <div className="pointer-events-none absolute inset-0 hidden md:block">
-        <div className="absolute top-1/2 right-[8%] aspect-square w-[42vw] max-w-[640px] -translate-y-1/2">
-          <Orb hue={280} hoverIntensity={0.25} />
+      {/* Desktop: animated Orb unless user prefers reduced motion */}
+      {!prefersReducedMotion && (
+        <div className="pointer-events-none absolute inset-0 hidden md:block">
+          <div className="absolute top-1/2 right-[8%] aspect-square w-[42vw] max-w-[640px] -translate-y-1/2">
+            <Orb hue={280} hoverIntensity={0.25} />
+          </div>
         </div>
-      </div>
-      <div className="pointer-events-none absolute inset-0 md:hidden">
+      )}
+      {/* Mobile (always) and desktop reduced-motion fallback: static image */}
+      <div
+        className={`pointer-events-none absolute inset-0 ${
+          prefersReducedMotion ? '' : 'md:hidden'
+        }`}
+      >
         <Image
           src="/images/hero-fallback.png"
           alt=""
