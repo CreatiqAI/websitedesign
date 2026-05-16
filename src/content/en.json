@@ -1,0 +1,143 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "The Sanctum",
+    "services": "Modalities",
+    "contact": "Begin"
+  },
+  "home": {
+    "heroTagline": "Where stillness becomes light.",
+    "heroCta": "Begin",
+    "philosophyHeading": "A quieter return to yourself",
+    "philosophyBody": "Lumina is a small sanctuary for sound, breath, and presence. Treatments are unhurried. Sessions are private. Nothing here asks anything of you.",
+    "philosophyPullQuote": "The work of healing is the work of remembering you were never broken.",
+    "modalitiesHeading": "Modalities",
+    "modalitiesIntro": "Six ways to come back to your body.",
+    "modalitiesViewAll": "View all modalities",
+    "testimonialsHeading": "From our guests",
+    "beginHeading": "Begin your session",
+    "beginBody": "We respond within one working day.",
+    "beginCta": "Begin"
+  },
+  "about": {
+    "heroHeading": "The Sanctum",
+    "heroSubheading": "A private space, built around your nervous system.",
+    "originHeading": "Origin",
+    "originBody": "Lumina began as a single room above a bookshop, opened for friends who had nowhere to land. We grew slowly, by referral, into the practice we are now. Discretion is still our quiet rule.",
+    "founderHeading": "The lead practitioner",
+    "founderName": "Dr. Anya Lim",
+    "founderBio": "Anya trained in sound therapy in Bali and breathwork in Berlin. She has held space for over four hundred guests across a decade of practice.",
+    "founderCredentials": "MA Integrative Health · IICT Certified Sound Practitioner · Wim Hof Instructor",
+    "valuesHeading": "What guides us",
+    "values": [
+      { "title": "Presence", "body": "We meet you where you are. We do not rush." },
+      { "title": "Care", "body": "Every detail of the room is for your nervous system." },
+      { "title": "Discretion", "body": "Your visit is yours. We hold it gently." }
+    ],
+    "galleryHeading": "The space"
+  },
+  "services": {
+    "heroHeading": "Modalities",
+    "heroSubheading": "Six practices, each chosen for depth.",
+    "inquireCta": "Inquire about this session",
+    "items": [
+      {
+        "slug": "sound-healing",
+        "name": "Sound Healing",
+        "teaser": "Crystal bowls, gongs, and tuning forks tuned to your body.",
+        "duration": "75 min",
+        "description": "Lying still, you receive frequencies that gently re-pattern the nervous system. Many guests describe it as the rest they had been chasing for years.",
+        "benefits": [
+          "Deep parasympathetic rest",
+          "Gentle release of held tension",
+          "Mental clarity post-session"
+        ]
+      },
+      {
+        "slug": "reiki",
+        "name": "Reiki",
+        "teaser": "A traditional Japanese energy practice. Touch is light or none at all.",
+        "duration": "60 min",
+        "description": "Reiki invites your system to do its own work. We hold space; you do less than you think.",
+        "benefits": ["Settled mind", "Restored sleep", "Sense of completion"]
+      },
+      {
+        "slug": "breathwork",
+        "name": "Breathwork",
+        "teaser": "Guided breath patterns to move stuck feeling through the body.",
+        "duration": "60 min",
+        "description": "A structured session that uses your breath as a doorway. We work in cycles, with quiet music.",
+        "benefits": ["Emotional release", "Embodied focus", "Energetic reset"]
+      },
+      {
+        "slug": "meditation-guidance",
+        "name": "Meditation Guidance",
+        "teaser": "One-to-one mentoring for a sustainable practice.",
+        "duration": "50 min",
+        "description": "Whether you are starting or refining, we work with what your life actually holds.",
+        "benefits": [
+          "A practice that fits your week",
+          "Less performance, more rest",
+          "Practical tools"
+        ]
+      },
+      {
+        "slug": "crystal-therapy",
+        "name": "Crystal Therapy",
+        "teaser": "Stones placed along the body to support intention.",
+        "duration": "75 min",
+        "description": "An older practice, held lightly. We pair stones to what you are working with this season.",
+        "benefits": ["A sense of being held", "Symbolic anchor for change", "Quiet rest"]
+      },
+      {
+        "slug": "energy-alignment",
+        "name": "Energy Alignment",
+        "teaser": "An integrative session combining hands-on work and stillness.",
+        "duration": "90 min",
+        "description": "Our deepest offering, weaving multiple modalities into a single ceremony.",
+        "benefits": ["Comprehensive reset", "Sustained calm", "Sense of recalibration"]
+      }
+    ]
+  },
+  "contact": {
+    "heroHeading": "Begin",
+    "heroSubheading": "Tell us a little. We will answer with care.",
+    "form": {
+      "name": "Your name",
+      "email": "Email",
+      "phone": "Phone (optional)",
+      "modality": "Modality",
+      "modalityPlaceholder": "Select a modality (optional)",
+      "date": "Preferred date (optional)",
+      "message": "A note",
+      "submit": "Send",
+      "submitting": "Sending…",
+      "success": "Thank you. We will respond within one working day.",
+      "error": "Something went wrong. Please try again or write to us directly."
+    },
+    "locationHeading": "Where to find us",
+    "addressLabel": "Address",
+    "hoursLabel": "Hours",
+    "socialsHeading": "Elsewhere"
+  },
+  "testimonials": [
+    { "quote": "I have not slept like that in years.", "attribution": "L.W., Kuala Lumpur" },
+    { "quote": "Something gentle and final happened.", "attribution": "C.T., Singapore" },
+    {
+      "quote": "I cried in the quietest way. Then I felt better than I had in months.",
+      "attribution": "M.S., Penang"
+    }
+  ],
+  "footer": {
+    "rights": "All rights reserved.",
+    "credit": "Crafted with care."
+  },
+  "music": {
+    "enablePrompt": "Enable ambience",
+    "toggleAriaPlay": "Play ambient music",
+    "toggleAriaPause": "Pause ambient music",
+    "trayHeading": "Ambience",
+    "volume": "Volume",
+    "close": "Close"
+  }
+}
