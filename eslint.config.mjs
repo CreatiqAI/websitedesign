@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     'out/**',
     'build/**',
     'next-env.d.ts',
+    // Source-owned React Bits components installed via jsrepo. Upstream code
+    // style intentionally not refactored — we tune defaults only.
+    'src/components/reactbits/**',
   ]),
 ]);
 

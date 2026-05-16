@@ -1,0 +1,9 @@
+{
+  "$schema": "https://jsrepo.dev/schema.json",
+  "repos": ["github/davidhdev/react-bits"],
+  "includeTests": false,
+  "paths": {
+    "*": "./src/components/reactbits"
+  },
+  "watermark": false
+}
