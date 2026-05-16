@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { PageFrame } from '@/components/layout/PageFrame';
+import { buildLocalBusinessJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
   title: { default: 'Lumina · 灵境 — 於靜，見光', template: '%s · 灵境' },
@@ -13,6 +14,10 @@ export default function ZhLayout({ children }: { children: React.ReactNode }) {
         dangerouslySetInnerHTML={{
           __html: 'document.documentElement.lang = "zh-CN";',
         }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildLocalBusinessJsonLd('zh')) }}
       />
       <PageFrame locale="zh">{children}</PageFrame>
     </>
