@@ -1,16 +1,20 @@
 import type { Metadata } from 'next';
 import { fraunces, inter, notoSerifSC } from '@/lib/fonts';
+import { PageFrame } from '@/components/layout/PageFrame';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Lumina · 灵境 — Where stillness becomes light',
-  description: 'A sanctuary for sound, breath, and presence.',
+  metadataBase: new URL('https://lumina-sanctum.com'),
+  title: { default: 'Lumina · 灵境 — Where stillness becomes light', template: '%s · Lumina' },
+  description: 'A sanctuary for sound, breath, and presence in Kuala Lumpur.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${fraunces.variable} ${inter.variable} ${notoSerifSC.variable}`}>
-      <body className="font-[var(--font-inter)] antialiased">{children}</body>
+      <body className="antialiased">
+        <PageFrame locale="en">{children}</PageFrame>
+      </body>
     </html>
   );
 }
