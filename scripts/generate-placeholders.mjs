@@ -17,7 +17,7 @@
  *   - Subtle radial bloom + grain dots
  *   - Faint corner watermark "Lumina · 灵境 · placeholder"
  */
-import { writeFileSync, mkdirSync } from 'node:fs';
+import { mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
